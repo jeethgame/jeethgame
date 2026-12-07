@@ -38,7 +38,7 @@
 | **LevelUp** | AI-Powered Career OS with agentic tool calling, SSE streaming, human-in-the-loop approval & voice tutoring | React 18, FastAPI, NVIDIA NIM, Firebase | [Live Demo](https://level-up-new.vercel.app) · [Repo](https://github.com/jeethgame/LevelUp) |
 | **OpenVerify** | Web verification & trust platform | JavaScript, Vercel | [Live Demo](https://openverify-iota.vercel.app) · [Repo](https://github.com/jeethgame/openverify) |
 | **AI Interview Agent** | Full-duplex conversational mock interview & coding assessment platform | Amazon Bedrock (Nova 2 Sonic), FastAPI, WebSockets | [Repo](https://github.com/jeethgame/ai-interview-agent) |
-| **AI Verification System** | Enterprise document verification & fraud intelligence with hybrid OCR and semantic retrieval | Python, NVIDIA NIM, EasyOCR, FAISS | [Repo](https://github.com/jeethgame/ai-verification-system) |
+| **AI Verification System** | Enterprise document verification & fraud intelligence with hybrid OCR and semantic retrieval | Python, NVIDIA NIM, EasyOCR, FAISS | [Live Demo](https://ai-verification-system.vercel.app/) · [Repo](https://github.com/jeethgame/ai-verification-system) |
 | **Flame in Freefall** | *NASA Space Apps 2026*: ML flammability risk & fire-safety insights from NASA PSI microgravity data | Python, ML, Interactive Dashboard | [Repo](https://github.com/jeethgame/flame-in-freefall) |
 | **Multimodal Image Retrieval** | Multimodal image retrieval benchmark (*Zipydo Internship*) | Python, Multimodal Embeddings | [Repo](https://github.com/jeethgame/multimodal-image-retrieval-benchmark) |
 | **Aadhaar Risk Engine** | Behavioral risk analysis & proactive anomaly detection pipeline | Python, Jupyter, ML | [Repo](https://github.com/jeethgame/aadhaar-behavior-risk-analysis) |
